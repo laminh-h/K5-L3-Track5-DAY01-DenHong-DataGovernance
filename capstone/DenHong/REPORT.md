@@ -4,7 +4,7 @@ Thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ t
 
 - **Nhóm:** Đen Hồng
 - **Thành viên:** …
-- **Ca được giao:** …
+- **Ca được giao:** Robodebt (Chính phủ Úc, 2015–2019)
 
 > [!TIP]
 > **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.

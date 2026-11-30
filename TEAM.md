@@ -2,7 +2,7 @@
 
 - **Tên nhóm:** Đen Hồng
 - **Lớp**
-- **Ca được giao**
+- **Ca được giao:** Robodebt (Chính phủ Úc, 2015–2019)
 
 ## Thành viên và phân công
 
