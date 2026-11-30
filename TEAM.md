@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 01
 
 - **Tên nhóm:** Đen Hồng
-- **Lớp**
+- **Lớp:** K5 · L3 · Track 5
 - **Ca được giao:** Robodebt (Chính phủ Úc, 2015–2019)
 
 ## Thành viên và phân công
