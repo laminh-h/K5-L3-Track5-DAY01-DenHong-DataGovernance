@@ -3,7 +3,7 @@
 Thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** Đen Hồng
-- **Thành viên:** …
+- **Thành viên:** Hoàng Lam Minh (Trưởng nhóm), Nguyễn Thị Thanh Thúy (Steward dữ liệu), Nguyễn Thị Hồng San (Phụ trách quyền riêng tư), Đinh Thị Thu Hường (Phụ trách rủi ro AI, Người trình bày)
 - **Ca được giao:** Robodebt (Chính phủ Úc, 2015–2019)
 
 > [!TIP]
