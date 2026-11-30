@@ -13,7 +13,7 @@
 | 1 | Hoàng Lam Minh | 2A202603566 | Trưởng nhóm | `TEAM.md`, `cam-ket-nhom.md`; REPORT: Tóm tắt cho lãnh đạo, Đề xuất của nhóm; chốt khi bất đồng; rà bài theo Rubric, chạy `check_submission`, nộp bài |
 | 2 | Nguyễn Thị Thanh Thúy | | Steward dữ liệu | REPORT Phần A câu 1–4 (tóm tắt, lỗi gì, ai thấy khi nào, quyết định bị thiếu) và Dòng thời gian; rà bằng chứng cho mọi kết luận. Câu 4 chốt sớm để TV3, TV4 làm tiếp |
 | 3 | Nguyễn Thị Hồng San | | Phụ trách quyền riêng tư | REPORT Phần A câu 5–7 (vai trò, kiểu hỏng, chi phí); `ban-do-vai-tro.md`, đối chiếu Luật 60/2024 và 91/2025; rà checklist tự kiểm handout 06 |
-| 4 | Đinh Thị Thu Hường | | Phụ trách rủi ro AI + Người trình bày | REPORT Phần B (3 thẻ kiểm soát, mỗi thẻ đủ ngưỡng, người ký, tự động, bằng chứng, đáng làm không); trình bày 2 phút trên A1; lab mở rộng nếu còn thời gian |
+| 4 | Đinh Thị Hường | 2A202603569 | Phụ trách rủi ro AI + Người trình bày | REPORT Phần B (3 thẻ kiểm soát, mỗi thẻ đủ ngưỡng, người ký, tự động, bằng chứng, đáng làm không); trình bày 2 phút trên A1; lab mở rộng nếu còn thời gian |
 
 ## INDIVIDUAL
 
@@ -23,3 +23,8 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**
+
+### DinhThiHuong-2A202603569
+
+- **Phần tôi đã đóng góp:** Viết Phần B của REPORT: ba thẻ kiểm soát cho ca Robodebt, đặt ở ba điểm kiểm soát AI. Thẻ 1 là cổng phê duyệt pháp lý trước khi bật quy tắc tính nợ, Thẻ 2 chặn thư đòi nợ khi căn cứ duy nhất là thu nhập ATO chia bình quân, Thẻ 3 tự dừng phát nợ khi tỉ lệ nợ bị giảm hoặc xóa sau rà soát từ 10% trở lên. Mỗi thẻ có ngưỡng kiểm tra được, một chức danh ký, cách tự động trong hệ thống, bằng chứng để lại, và phép so "chi phí × số lần chạy" với "xác suất × thiệt hại" kèm giả định. Tôi đề xuất Thẻ 1 là kiểm soát rẻ nhất mà vẫn chặn được sự cố.
+- **Điều tôi học được:** Ở Robodebt, sai sót không nằm ở chỗ không ai biết: pháp chế đã cảnh báo từ năm 2014 và Tòa phúc thẩm hành chính đã nói cách tính trái luật từ tháng 3/2017, vậy mà hệ thống vẫn chạy đến tháng 11/2019. Cái thiếu là một quyết định chính thức có người ký và một điểm dừng tự động. Từ đó tôi hiểu một kiểm soát chỉ có giá trị khi nó có ngưỡng rõ, đúng một người chịu trách nhiệm, và chạy trong hệ thống thay vì trông vào việc mọi người "chú ý hơn".

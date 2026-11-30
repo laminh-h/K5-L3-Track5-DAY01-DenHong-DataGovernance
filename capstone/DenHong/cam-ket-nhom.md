@@ -7,10 +7,10 @@
 | Trưởng nhóm | Điều phối công việc, theo dõi tiến độ, xử lý các vấn đề phát sinh, chịu trách nhiệm tổng hợp và ký nộp sản phẩm cuối cùng | Hoàng Lam Minh |
 | Steward dữ liệu | Quản lý định nghĩa dữ liệu, đảm bảo tính nhất quán, chính xác và chất lượng dữ liệu trong các sản phẩm của nhóm | Nguyễn Thị Thanh Thúy |
 | Phụ trách quyền riêng tư | Theo dõi việc sử dụng dữ liệu cá nhân, kiểm tra nguy cơ lộ lọt thông tin và đảm bảo các hoạt động của nhóm tuân thủ yêu cầu về quyền riêng tư, đối chiếu Luật 91/2025 | Nguyễn Thị Hồng San |
-| Phụ trách rủi ro AI | Theo dõi rủi ro khi sử dụng AI, đánh giá các mô hình AI trong CaseCo và đề xuất các biện pháp kiểm soát phù hợp | Đinh Thị Thu Hường |
-| Người trình bày | Chuẩn bị nội dung thuyết trình, trình bày kết quả và trả lời câu hỏi, bảo vệ các quyết định của nhóm trong quá trình đánh giá | Đinh Thị Thu Hường |
+| Phụ trách rủi ro AI | Theo dõi rủi ro khi sử dụng AI, đánh giá các mô hình AI trong CaseCo và đề xuất các biện pháp kiểm soát phù hợp | Đinh Thị Hường |
+| Người trình bày | Chuẩn bị nội dung thuyết trình, trình bày kết quả và trả lời câu hỏi, bảo vệ các quyết định của nhóm trong quá trình đánh giá | Đinh Thị Hường |
 
-*Nhóm có 4 thành viên cho 5 vai: Đinh Thị Thu Hường kiêm hai vai Phụ trách rủi ro AI và Người trình bày.*
+*Nhóm có 4 thành viên cho 5 vai: Đinh Thị Hường kiêm hai vai Phụ trách rủi ro AI và Người trình bày.*
 
 ---
 
@@ -18,7 +18,7 @@
 
 | Mục | Cam kết của nhóm |
 |---|---|
-| Tên nhóm và thành viên, kèm vai | Nhóm Đen Hồng: Hoàng Lam Minh – Trưởng nhóm; Nguyễn Thị Thanh Thúy – Steward dữ liệu; Nguyễn Thị Hồng San – Phụ trách quyền riêng tư; Đinh Thị Thu Hường – Phụ trách rủi ro AI và Người trình bày. Mỗi thành viên chịu trách nhiệm hoàn thành nhiệm vụ thuộc vai trò của mình và phối hợp với các thành viên khác. |
+| Tên nhóm và thành viên, kèm vai | Nhóm Đen Hồng: Hoàng Lam Minh – Trưởng nhóm; Nguyễn Thị Thanh Thúy – Steward dữ liệu; Nguyễn Thị Hồng San – Phụ trách quyền riêng tư; Đinh Thị Hường – Phụ trách rủi ro AI và Người trình bày. Mỗi thành viên chịu trách nhiệm hoàn thành nhiệm vụ thuộc vai trò của mình và phối hợp với các thành viên khác. |
 | Mục tiêu của nhóm cho Capstone | Nhóm cam kết hoàn thành đầy đủ các sản phẩm Capstone trước 23h59 ngày 30/11/2026, đảm bảo chất lượng, tính chính xác, khả năng giải thích và tuân thủ các nguyên tắc Data Governance, hướng tới đạt tối thiểu 85 điểm theo Rubric. |
 | Quyết định khi bất đồng và người chốt | Khi có bất đồng, các thành viên sẽ trao đổi dựa trên dữ liệu, yêu cầu đề bài và tiêu chí đánh giá trong tối đa 15 phút. Nếu chưa thống nhất, nhóm tiến hành biểu quyết. Trường hợp số phiếu ngang nhau hoặc cần quyết định cuối cùng để đảm bảo tiến độ, Trưởng nhóm sẽ là người chốt quyết định và chịu trách nhiệm về lựa chọn đó. |
 | Lịch làm việc cố định mỗi tuần | Nhóm thống nhất họp định kỳ vào thứ Bảy, lúc 20h00, qua Google Meet. Trong buổi họp, nhóm cập nhật tiến độ, rà soát các đầu việc, giải quyết vấn đề tồn đọng và phân công nhiệm vụ cho tuần tiếp theo. Thành viên không thể tham dự cần báo trước ít nhất 2 giờ và cập nhật tiến độ công việc của mình. |
@@ -48,4 +48,4 @@ Nhóm không chỉ hướng đến hoàn thành Capstone mà còn xây dựng c�
 
 - Trưởng nhóm: Hoàng Lam Minh
 - Ngày cam kết: 30/11/2026
-- Các thành viên xác nhận: Nguyễn Thị Thanh Thúy, Nguyễn Thị Hồng San, Đinh Thị Thu Hường
+- Các thành viên xác nhận: Nguyễn Thị Thanh Thúy, Nguyễn Thị Hồng San, Đinh Thị Hường
