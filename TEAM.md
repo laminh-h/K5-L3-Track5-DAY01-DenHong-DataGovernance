@@ -10,10 +10,10 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | Trưởng nhóm | `TEAM.md`, `cam-ket-nhom.md`; REPORT: Tóm tắt cho lãnh đạo, Đề xuất của nhóm; chốt khi bất đồng; rà bài theo Rubric, chạy `check_submission`, nộp bài |
-| 2 | | | Steward dữ liệu | REPORT Phần A câu 1–4 (tóm tắt, lỗi gì, ai thấy khi nào, quyết định bị thiếu) và Dòng thời gian; rà bằng chứng cho mọi kết luận. Câu 4 chốt sớm để TV3, TV4 làm tiếp |
-| 3 | | | Phụ trách quyền riêng tư | REPORT Phần A câu 5–7 (vai trò, kiểu hỏng, chi phí); `ban-do-vai-tro.md`, đối chiếu Luật 60/2024 và 91/2025; rà checklist tự kiểm handout 06 |
-| 4 | | | Phụ trách rủi ro AI + Người trình bày | REPORT Phần B (3 thẻ kiểm soát, mỗi thẻ đủ ngưỡng, người ký, tự động, bằng chứng, đáng làm không); trình bày 2 phút trên A1; lab mở rộng nếu còn thời gian |
+| 1 | Hoàng Lam Minh | 2A202603566 | Trưởng nhóm | `TEAM.md`, `cam-ket-nhom.md`; REPORT: Tóm tắt cho lãnh đạo, Đề xuất của nhóm; chốt khi bất đồng; rà bài theo Rubric, chạy `check_submission`, nộp bài |
+| 2 | Nguyễn Thị Thanh Thúy | | Steward dữ liệu | REPORT Phần A câu 1–4 (tóm tắt, lỗi gì, ai thấy khi nào, quyết định bị thiếu) và Dòng thời gian; rà bằng chứng cho mọi kết luận. Câu 4 chốt sớm để TV3, TV4 làm tiếp |
+| 3 | Nguyễn Thị Hồng San | | Phụ trách quyền riêng tư | REPORT Phần A câu 5–7 (vai trò, kiểu hỏng, chi phí); `ban-do-vai-tro.md`, đối chiếu Luật 60/2024 và 91/2025; rà checklist tự kiểm handout 06 |
+| 4 | Đinh Thị Thu Hường | | Phụ trách rủi ro AI + Người trình bày | REPORT Phần B (3 thẻ kiểm soát, mỗi thẻ đủ ngưỡng, người ký, tự động, bằng chứng, đáng làm không); trình bày 2 phút trên A1; lab mở rộng nếu còn thời gian |
 
 ## INDIVIDUAL
 
