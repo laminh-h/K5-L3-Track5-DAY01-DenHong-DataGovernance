@@ -92,8 +92,10 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Kho
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+Nhóm đề cử **Thẻ 1 · Cổng phê duyệt pháp lý bắt buộc trước khi bật hoặc đổi quy tắc tính nợ tự động**. Thẻ này rẻ nhất trong ba thẻ: khoảng 0,15–0,45 triệu AUD cho 3 phiên bản quy tắc trong 2016–2019, so với 0,2–0,5 triệu AUD lập trình cộng 8–59 triệu AUD mỗi năm rà hồ sơ của Thẻ 2, và 0,3–0,6 triệu AUD cộng 0,1–0,2 triệu AUD mỗi năm của Thẻ 3 (Phần B, dòng "Đáng làm không"). Đây cũng là thẻ duy nhất chặn sự cố **trước khi hệ thống được bật**: theo căn cứ ghi dưới Thẻ 1 (tháng 11/2014 pháp chế đã được tư vấn rằng cách bình quân thu nhập không dùng được nếu không sửa luật), điều kiện (1) và (2) của thẻ lẽ ra đã giữ OCI lại từ tháng 7/2016. Thẻ 2 cũng chặn được thư nợ, nhưng phải chặn từng hồ sơ với chi phí lặp lại mỗi năm; Thẻ 3 phải chờ có đủ hồ sơ được rà soát hoặc có quyết định AAT mới kích hoạt, nên không chặn được đợt đầu (7/2016 đến 3/2017). Chi phí của Thẻ 1 nhỏ hơn rủi ro ước tính (175–525 triệu AUD, giả định 10–30% khả năng quy tắc trái luật lọt lên × 1,751 tỷ AUD) hàng trăm lần trở lên. Thẻ 3 và Thẻ 2 vẫn nên làm sau, làm lưới an toàn khi cổng phê duyệt bị bỏ qua hoặc ý kiến pháp lý sai. Thẻ 3 xếp ưu tiên vừa vì chi phí thấp và bắt được cả lỗi mà ý kiến pháp lý bỏ sót. Thẻ 2 xếp ưu tiên thấp vì khi Thẻ 1 hoạt động, quy tắc chỉ dựa trên thu nhập bình quân sẽ không được bật, nên Thẻ 2 chủ yếu là lớp dự phòng, trong khi chi phí lặp lại mỗi năm của nó cao nhất trong ba thẻ.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Triển khai Thẻ 1: nối pipeline triển khai với sổ phê duyệt pháp lý, chặn mọi phiên bản quy tắc tính nợ chưa có ý kiến "hợp pháp" khớp mã băm | Trưởng pháp chế (Chief Counsel) của DHS | Trước khi bật hoặc đổi phiên bản quy tắc tính nợ kế tiếp | Cao |
+| Triển khai Thẻ 3: job hằng đêm tính tỉ lệ nợ bị giảm hoặc xóa theo phiên bản quy tắc, tự dừng khi vượt 10% hoặc có quyết định AAT/tòa án | Phó Tổng thư ký phụ trách chương trình tuân thủ và thu nợ (Deputy Secretary) của DHS | Trong 90 ngày | Vừa |
+| Triển khai Thẻ 2: quy tắc trong engine giữ lại mọi hồ sơ chỉ có thu nhập ATO chia bình quân, không phát thư nợ khi thiếu chứng từ theo kỳ | Tổng giám đốc phụ trách Tuân thủ thanh toán (General Manager, Payment Integrity) của DHS | Trong 180 ngày | Thấp |
