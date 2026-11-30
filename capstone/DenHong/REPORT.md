@@ -1,7 +1,5 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
-
 - **Nhóm:** Đen Hồng
 - **Thành viên:** Hoàng Lam Minh (Trưởng nhóm), Nguyễn Thị Thanh Thúy (Steward dữ liệu), Nguyễn Thị Hồng San (Phụ trách quyền riêng tư), Đinh Thị Hường (Phụ trách rủi ro AI, Người trình bày)
 - **Ca được giao:** Robodebt (Chính phủ Úc, 2015–2019)
@@ -13,9 +11,9 @@ Thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ t
 
 Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Kết luận:** Robodebt xảy ra vì chưa từng có một quyết định chính thức, bằng văn bản, do một chức danh ký, về việc có được dùng thu nhập năm của ATO chia bình quân làm căn cứ duy nhất để ra nợ hay không, cả trước khi bật hệ thống (7/2016) lẫn khi có cảnh báo pháp lý và phán quyết AAT sau đó (Phần A, câu 4).
+- **Con số đáng chú ý nhất:** cách tính đã bị cảnh báo là không phù hợp với luật từ cuối 2014, khoảng 18–20 tháng trước khi hệ thống chạy; có phán quyết đầu tiên kết luận trái luật sau khoảng 8 tháng chạy (8/3/2017), nhưng phải sau khoảng 40 tháng (11/2019) mới đổi hướng; hậu quả là 1,751 tỷ AUD nợ bị xóa hoặc giảm, gồm 746 triệu AUD hoàn cho khoảng 381.000 người ([`robodebt.md`](../../docs/ho-so-ca/robodebt.md), dòng 5; Dòng thời gian).
+- **Đề nghị:** Tổng thư ký DHS, với vai trò Owner của quyết định (Phần A, câu 5), giao Trưởng pháp chế (Chief Counsel) của DHS ký và vận hành cổng phê duyệt pháp lý (Thẻ 1) trước khi bật hoặc đổi phiên bản quy tắc tính nợ kế tiếp; Phó Tổng thư ký phụ trách chương trình tuân thủ và thu nợ triển khai cơ chế tự dừng (Thẻ 3) trong 90 ngày làm lưới an toàn.
 
 ## Dòng thời gian
 
