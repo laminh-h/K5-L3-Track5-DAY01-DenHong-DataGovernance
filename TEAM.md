@@ -24,6 +24,11 @@ Mỗi thành viên sao chép mẫu dưới đây và điền phần của mình.
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**
 
+### HoangLamMinh-2A202603566
+
+- **Phần tôi đã đóng góp:** Làm trưởng nhóm (vai A của nhóm): tạo và đặt tên repo nhóm theo quy ước `K5-L3-Track5-DAY01-DenHong-DataGovernance`, mời thành viên, dựng thư mục `capstone/DenHong/`. Chia 5 vai cho 4 người (một bạn kiêm Người trình bày), ghi phân công vào `TEAM.md`. Chọn ca Robodebt cho nhóm. Viết và chốt `cam-ket-nhom.md`: đặt hạn 23h59 ngày 30/11/2026, lịch họp thứ Bảy 20h00 qua Google Meet, quy trình bất đồng (bàn 15 phút, biểu quyết, trưởng nhóm chốt), và sửa mục cam kết chung để chỉ một người chịu trách nhiệm giải trình thay vì "cả nhóm cùng chịu trách nhiệm". Gom bài thành viên, rà theo Rubric và nộp.
+- **Điều tôi học được:** Governance là đặt ra quyết định (ai được quyết, theo quy tắc nào), còn management là thi hành quyết định đã đặt ra; một sự cố dữ liệu thường không đứt ở bước "lỗi tồn tại" mà ở bước chuyển từ "có người thấy" sang "có quyết định chính thức". Trách nhiệm chỉ có thật khi gắn với đúng một chức danh: theo RACI, nhiều người có thể là R nhưng chỉ một người là A, và ghi "cả nhóm" hay "phòng IT" nghĩa là chưa ai giữ quyết định. Một kiểm soát chỉ kiểm tra được khi có đủ ngưỡng cụ thể, một người ký, cách chạy tự động trong hệ thống và bằng chứng để lại, và nó đáng làm khi chi phí × số lần chạy nhỏ hơn xác suất × thiệt hại.
+
 ### DinhThiHuong-2A202603569
 
 - **Phần tôi đã đóng góp:** Viết Phần B của REPORT: ba thẻ kiểm soát cho ca Robodebt, đặt ở ba điểm kiểm soát AI. Thẻ 1 là cổng phê duyệt pháp lý trước khi bật quy tắc tính nợ, Thẻ 2 chặn thư đòi nợ khi căn cứ duy nhất là thu nhập ATO chia bình quân, Thẻ 3 tự dừng phát nợ khi tỉ lệ nợ bị giảm hoặc xóa sau rà soát từ 10% trở lên. Mỗi thẻ có ngưỡng kiểm tra được, một chức danh ký, cách tự động trong hệ thống, bằng chứng để lại, và phép so "chi phí × số lần chạy" với "xác suất × thiệt hại" kèm giả định. Tôi đề xuất Thẻ 1 là kiểm soát rẻ nhất mà vẫn chặn được sự cố.
